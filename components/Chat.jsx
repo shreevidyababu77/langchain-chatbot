@@ -111,7 +111,7 @@ export default function Chat() {
           </div>
           <div>
             <h1 className="text-base font-semibold leading-tight">Nova</h1>
-            <p className="text-xs text-zinc-500">LangChain.js · Groq · Llama 3.3</p>
+            <p className="text-xs text-zinc-500">LangChain.js · Groq · GPT-OSS 120B</p>
           </div>
         </div>
         <button
